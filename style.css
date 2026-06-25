@@ -1,0 +1,58 @@
+body {
+    background-color:hsl(47, 88%, 63%); 
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:100vh;
+}
+article { 
+    background-color:hsl(0, 0%, 100%);
+    font-family: 'Figtree', sans-serif;
+    width:335px;
+    padding:20px;
+    border-radius:15px;
+    font-size:16px;
+    border:1px solid hsl(0, 0%, 7%);
+    box-shadow:6px 6px 0 hsl(0, 0%, 7%);
+}
+.image {
+    border-radius:10px;
+}
+a:hover {
+    color:hsl(47, 88%, 63%);
+}
+a {
+    text-decoration: none;
+    color:hsl(0, 0%, 7%);
+    font-weight:800;
+    font-size:24px;
+}
+div {
+    display:flex;
+    gap:8px;
+    align-items:center;
+}
+.image-of-author {
+    height:40px;
+    width:40px;
+}
+.purpose {
+    font-weight:800;
+    color:hsl(0, 0%, 7%);
+    background-color:hsl(47, 88%, 63%);
+    width:fit-content;
+    padding:5px 15px;
+    border-radius:8px;
+}
+.publication-time {
+    font-weight:500;
+    color:hsl(0, 0%, 7%);
+}
+.name-of-author {
+    font-weight:800;
+    color:hsl(0, 0%, 7%);
+}
+.details {
+    font-weight:500;
+    color:hsl(0, 0%, 42%);
+}
